@@ -9,5 +9,34 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261216-203252-8794-RosenPairSumCountHasLinearAsymptoticUpperBound",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "e2024d1ff52a91588e479314182c1d4bc97b2ec641cc94bbe943184ec688fe68",
+      "source": {
+        "revision": "a9702b0071e021ecfe815403361b1091c28a2956",
+        "path": "README.md",
+        "sha256": "acd80664cc5968f71ba47cfcb8839149371107b0968cab0c6f9a8c22618398a6",
+        "authors": [
+          "Paul Erdős",
+          "Kenneth Rosen"
+        ],
+        "locator": "Printed p. 71 (PDF p. 29), paragraph beginning “A few days ago, Kenneth Rosen told me the following construction”, final two sentences beginning “Unfortunately, we could not even prove” and “There is little doubt”.",
+        "prior_credit": "Kenneth Rosen constructed the sequence. In the same paragraph, Paul Erdős reports that he and Rosen could not establish the asymptotic upper bound and says they expect it to hold."
+      },
+      "reading": {
+        "en": {
+          "statement": "For every real $\\delta>0$, is it true that $R(x)\\le (1+\\delta)x$ for all sufficiently large nonnegative integers $x$? The construction gives $R(x)\\ge x$, so this is equivalent to $R(x)=x+o(x)$.",
+          "title": "Asymptotic linear upper bound for the cumulative pair-sum count of Rosen’s sequence",
+          "value": "This question asks whether the cumulative pair-sum count has the predicted leading coefficient, without prescribing a rate for the relative error."
+        },
+        "zh": {
+          "statement": "对每个实数 $\\delta>0$，是否对所有充分大的非负整数 $x$ 都有 $R(x)\\le (1+\\delta)x$？由构造可知 $R(x)\\ge x$，所以该上界等价于 $R(x)=x+o(x)$。",
+          "title": "罗森数列累计二元和表示数的渐近线性上界",
+          "value": "此问确认累计二元和表示数的线性主项系数是否符合预期，无需指定相对误差的衰减速度。"
+        }
+      }
+    }
+  }
 }
